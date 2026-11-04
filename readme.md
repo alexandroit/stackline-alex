@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/alex/)** | **[npm](https://www.npmjs.com/package/@stackline/alex)** | **[Issues](https://github.com/alexandroit/stackline-alex/issues)** | **[Repository](https://github.com/alexandroit/stackline-alex)**
 
-**Current package version:** `1.0.4`
+**Current package version:** `1.0.5`
 
 ---
 
@@ -101,7 +101,7 @@ Then there was a [lot][tnw] [of][dailydot] [press][vice] [coverage][bustle].
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/alex@1.0.4` |
+| Package | `@stackline/alex@1.0.5` |
 | Supported Node.js | `>=20.19.0` |
 | Module entry | `index.js` (ES modules) |
 | Runtime dependencies | 22 direct dependencies |
@@ -821,6 +821,8 @@ Lots of [people helped since][contributors]!
 
 ## Credits and original authors
 
+<!--alex disable christian-->
+
 - Original project: [alex](https://github.com/get-alex/alex).
 - Titus Wormer.
 - Sindre Sorhus.
@@ -850,6 +852,8 @@ Lots of [people helped since][contributors]!
 - Stackline maintenance: [Alexandro Paixao Marques](https://www.linkedin.com/in/aleinfo/) and [Stackline contributors](https://github.com/alexandroit).
 
 Original copyright, license notices and contributor acknowledgements remain part of this distribution. Stackline maintenance does not replace authorship of the original work.
+
+<!--alex enable christian-->
 
 ## Community and Links
 

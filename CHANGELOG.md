@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5 - 2026-11-04
+
+- Adopt verified unified-engine and unified-diff security releases and refresh the remaining Stackline dependencies.
+- Audit development and fresh consumer installations; validate the README selected by npm before publication.
+
 ## 1.0.2 - 2026-09-28
 
 - Replace stale direct runtime and development dependencies with verified Stackline maintenance forks, preserving existing import names and compatibility tests.
